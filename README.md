@@ -138,18 +138,6 @@ Readout noise
 
 But you should still observe clear Bell state correlations.
 
-⚠️ Common Issues
-❌ “Failed to resolve 'auth.quantum-computing.ibm.com'”
-
-This occurs when:
-
-Running in an environment without internet access
-
-DNS resolution is blocked (e.g., Google Colab/Kaggle)
-
-In this case, IBM backend execution won’t work.
-Local Aer simulation will still run perfectly.
-
 📚 References
 
 Qiskit Documentation: https://qiskit.org/documentation
